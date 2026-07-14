@@ -1,0 +1,191 @@
+
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional</title>
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ícones FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Arquivo CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Barra Lateral (Perfil) -->
+        <aside class="sidebar glass-panel">
+            <div class="profile-header">
+                <div class="img-wrapper">
+                    <!-- Insira sua foto aqui -->
+                    <img src="/atividadefinal/imag/img.png"  class="profile-img">
+                </div>
+                <p class="greeting">Olá, meu nome é</p>
+                <h1 class="name">Artur Stein</h1>
+                
+                <!-- Efeito de digitação no cargo -->
+                <h2 class="role">
+                    <i class="fas fa-terminal icon-neon"></i> 
+                    <span id="typing-text"></span><span class="cursor">|</span>
+                </h2>
+            </div>
+            
+            <ul class="contact-list">
+                <li>
+                    <i class="fas fa-map-marker-alt"></i> 
+                    <span>Porto Alegre - RS</span>
+                </li>
+                <li>
+                    <i class="fab fa-whatsapp"></i> 
+                    <span>(51) 99999-7777</span>
+                </li>
+                <li>
+                    <i class="fas fa-envelope"></i> 
+                    <a href="294712@mesquita.com">294712@mesquita.com</a>
+                </li>
+                <li>
+                    <i class="fab fa-github"></i> 
+                    <a href="https://github.com/dashboard" target="_blank">https://github.com/dashboard</a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Conteúdo Principal (Acordeão) -->
+        <main class="content glass-panel">
+            <div class="accordion" id="accordion">
+                
+                <!-- Item: Habilidades -->
+                <div class="accordion-item active">
+                    <button class="accordion-header">
+                        <span class="header-title"><i class="fas fa-laptop-code"></i> Habilidades</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <h3 class="section-subtitle">Ferramentas (Hard Skills)</h3>
+                            <div class="tags-container">
+                                <span class="tag tech-tag"><i class="fab fa-html5"></i> HTML</span>
+                                <span class="tag tech-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+                                <span class="tag tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                               <span class="tag tech-tag"><i class="fab fa-js"></i> Java</span>
+                               
+                            </div>
+                            
+                            <h3 class="section-subtitle mt-4">Pessoais (Soft Skills)</h3>
+                            <div class="tags-container">
+                                
+                                <span class="tag soft-tag">Fácil Aprendizado</span>
+                                <span class="tag soft-tag">Trabalho em Equipe</span>
+                                <span class="tag soft-tag">Organização</span>
+                                <span class="tag soft-tag">Flexibilidade</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Sobre -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="header-title"><i class="fas fa-user-astronaut"></i> Sobre</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner text-content">
+                            <p>
+                                Meu nome é <strong>Artur Stein</strong>, sou estudante do Curso Técnico em Informática na Escola Técnica Mesquita. Comecei a estudar para adquirir novos conhecimentos na área de tecnologia e estou empenhado em adquirir as habilidades necessárias para me tornar um profissional.
+                            </p>
+                            <p>
+                                Estou disposto a trabalhar em equipe, buscando desenvolver projetos criativos e inovadores, e ajudando a empresa a alcançar seus objetivos. Agradeço pela consideração.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Idiomas -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="header-title"><i class="fas fa-globe-americas"></i> Idiomas</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <ul class="language-list">
+                                <li>
+                                    <div class="lang-info">
+                                        <span class="lang-name">Português</span>
+                                        <span class="lang-level badge-native">Nativo</span>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
+                                </li>
+                                <li>
+                                    <div class="lang-info">
+                                        <span class="lang-name">Inglês</span>
+                                        <span class="lang-level badge-inter">Básico</span>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                                </li>
+                                <li>
+                                    <div class="lang-info">
+                                        <span class="lang-name">Espanhol</span>
+                                        <span class="lang-level badge-inter">Básico</span>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Portfólio -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="header-title"><i class="fas fa-rocket"></i> Portfólio</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <div class="portfolio-grid">
+                                
+                                <!-- Projeto 1 -->
+                                <div class="portfolio-card">
+                                    <div class="card-glow"></div>
+                                    <div class="card-content">
+                                        <h3><i class="far fa-folder-open"></i> SPELT</h3>
+                                        <p>Portfólio Exemplo 1 desenvolvido durante as aulas. Foco em responsividade e design moderno.</p>
+                                        <div class="card-footer">
+                                            <span class="tech-mini">HTML/CSS</span>
+                                            <a href="#" target="_blank" class="btn-link">Ver Repo <i class="fas fa-external-link-alt"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Projeto 2 -->
+                                <div class="portfolio-card">
+                                    <div class="card-glow"></div>
+                                    <div class="card-content">
+                                        <h3><i class="far fa-folder-open"></i> Projeto JS</h3>
+                                        <p>Aplicação interativa utilizando manipulação de DOM e consumo de APIs externas.</p>
+                                        <div class="card-footer">
+                                            <span class="tech-mini">JavaScript</span>
+                                            <a href="#" target="_blank" class="btn-link">Ver Repo <i class="fas fa-external-link-alt"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Arquivo JS Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
+
